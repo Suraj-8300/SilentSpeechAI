@@ -30,6 +30,7 @@ while True:
     cv2.imshow("Object Counter", annotated)
 
     # Save the frame
+    # Consider implementing frame sampling, rate limiting, or a circular buffer mechanism to prevent disk exhaustion.
     frame_filename = os.path.join(save_dir, f"frame_{frame_id:05d}.jpg")
     cv2.imwrite(frame_filename, frame)
     frame_id += 1
